@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("pay-819587.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+  text-align: center;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+}
+
+#feedback {
+  font-weight: bold;
+  margin-top: 10px;
+}
